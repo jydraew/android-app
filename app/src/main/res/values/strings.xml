@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">칼로리 트래커</string>
+    <string name="nav_home">홈</string>
+    <string name="nav_report">리포트</string>
+    <string name="nav_settings">설정</string>
+    <string name="analyzing">AI 분석 중...</string>
+    <string name="take_photo_hint">음식을 화면 중앙에 맞춰주세요</string>
+    <string name="disclaimer">※ 칼로리 추정은 의학적 판단이 아닙니다</string>
+</resources>

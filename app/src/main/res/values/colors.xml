@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#2E9D4F</color>
+    <color name="colorPrimaryDark">#1B6B35</color>
+    <color name="colorPrimaryLight">#E8F5E9</color>
+    <color name="colorSecondary">#FF9800</color>
+    <color name="colorSecondaryDark">#F57C00</color>
+    <color name="colorBackground">#F8F9FA</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorError">#E53935</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorOnBackground">#212121</color>
+    <color name="colorOnSurface">#212121</color>
+    <color name="colorGray">#9E9E9E</color>
+    <color name="colorLightGray">#F5F5F5</color>
+    <color name="colorChartCarbs">#4CAF50</color>
+    <color name="colorChartProtein">#2196F3</color>
+    <color name="colorChartFat">#FF9800</color>
+    <color name="colorStreakOrange">#FF6B2C</color>
+</resources>
